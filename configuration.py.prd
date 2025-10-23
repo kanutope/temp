@@ -1,0 +1,31 @@
+from logging import INFO, DEBUG
+
+MODE = "PRD"
+LOGGING = INFO
+
+HOSTS = {
+    'youless': '172.16.1.13',
+}
+
+API = {
+    'identification': 'd?f=j',
+    'primary': 'e?f=j',
+    'secondary': 'f?f=j',
+    'actual': 'a?f=j',
+    'dayLog': 'V?f=j&m=',
+    'hourLog': 'V?f=j&d=',
+    '10-minuteLog': 'V?f=j&w=',
+    'minuteLog': 'V?f=j&h=',
+}
+
+BASE = 'http://' + HOSTS["youless"]
+API_URL = BASE +'/' + API["primary"]
+
+LAPSE = 0   # eternal loop
+
+DELAYS = {
+    "per3sec": 0,
+    "Sliding_1min": 0,
+    "Sliding_5min": 0,
+    "Sliding_15min": 0,
+}
